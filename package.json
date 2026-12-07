@@ -1,0 +1,13 @@
+{
+  "name": "clinica-vitali-api",
+  "version": "1.0.0",
+  "description": "API RESTful para la gestión de pacientes, médicos y citas de la clínica Vitali",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
