@@ -14,6 +14,7 @@ npm test         # pruebas automáticas
 
 ## Autenticación básica
 Los datos de ingreso se encuentran en el archivo ".env.example"
+
 Todas las rutas `/api/*` requieren usuario y contraseña (HTTP Basic). Define `API_USER` y `API_PASSWORD` en el entorno antes de iniciar la API; el servidor no arranca si falta alguna. `.env.example` enumera las variables, pero el proyecto no carga archivos `.env` automáticamente.
 
 ## Endpoints
