@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "nombre": "Dr. Luis Rojas",
+    "cedula_profesional": "MED-001",
+    "especialidad": "Cardiología",
+    "telefono": "2222-2222",
+    "correo": "lrojas@vitali.com",
+    "horario_consulta": "L-V 9:00-17:00",
+    "estado": "Activo"
+  },
+  {
+    "id": 2,
+    "nombre": "Dr. Ana María Valverde",
+    "cedula_profesional": "MED-002",
+    "especialidad": "Oncología",
+    "telefono": "2222-2010",
+    "correo": "Avalverde@vitali.com",
+    "horario_consulta": "L-V 8:00-16:00",
+    "estado": "Activo"
+  }
+]

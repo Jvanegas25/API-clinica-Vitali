@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ana Mora",
+    "cedula": "1-1111-1111",
+    "fecha_nacimiento": "1990-05-12",
+    "genero": "Femenino",
+    "direccion": "Alajuela",
+    "telefono": "7777-7777",
+    "correo": "ana@mail.com",
+    "estado_clinico": "En observación",
+    "fecha_registro": "2026-12-07"
+  },
+  {
+    "id": 2,
+    "nombre": "Gilber Barrantes",
+    "cedula": "1-1111-1234",
+    "fecha_nacimiento": "1996-06-15",
+    "genero": "Masculino",
+    "direccion": "Alajuela, Ciudad QUesada",
+    "telefono": "9998-8888",
+    "correo": "GBarrantes@mail.com",
+    "estado_clinico": "Urgencia",
+    "fecha_registro": "2026-12-07"
+  }
+]
